@@ -5,7 +5,7 @@ function setup() {
 }
 
 function draw() {
-  background(255,200,200);
+  background(100,100,255);
 
   fill(255);
   stroke(0);
